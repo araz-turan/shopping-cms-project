@@ -1,0 +1,96 @@
+.modal-parent {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+    overflow: scroll;
+}
+
+.modal-parent.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cms-title {
+    font-size: 2rem;
+}
+
+.delete-modal {
+    background-color: var(--white);
+    padding: 3rem;
+    text-align: center;
+}
+
+.delete-modal h1 {
+    font-size: 2rem;
+}
+
+.delete-modal-btns {
+    display: flex;
+    column-gap: 1.25rem;
+}
+
+.delete-btn {
+    width: 100%;
+    margin-top: 2rem;
+    font-size: 1.3rem;
+    padding: 1.25rem 0;
+    border: none;
+    outline: none;
+}
+
+.delete-modal-accept-btn {
+    background-color: var(--navy);
+    color: var(--white);
+    width: 100%;
+}
+
+.cms-main {
+    margin-top: 3.75rem;
+    padding: 1.25rem;
+    border-radius: 1.5rem;
+}
+
+.cms-table {
+    margin-top: 1.25rem;
+    width: 100%;
+    border-radius: 0.75rem;
+    background-color: var(--white);
+}
+
+.cms-table tr {
+    text-align: center;
+}
+
+.cms-table th, .cms-table td {
+    padding: 1.25rem;
+}
+
+.cms-table-btns {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+}
+
+.cms-btn {
+    /* height: 2rem; */
+    width: 100%;
+    padding: 0.5rem 1.25rem;
+    font-size: 1.1rem;
+    border-radius: 0.75rem;
+    color: var(--white);
+    background-color: var(--navy);
+    margin-right: 1.25rem;
+    border: 0;
+    outline: 0;
+}

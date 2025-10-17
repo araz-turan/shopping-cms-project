@@ -1,0 +1,83 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    column-gap: 1.25rem;
+}
+
+.admin-profile img {
+    width: 50px;
+    border-radius: 50px;
+}
+
+.admin-profile div {
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+}
+
+.admin-profile div h1 {
+    font-size: 1.2rem;
+}
+
+.admin-profile div h3 {
+    color: #85858585;
+}
+
+.header-left-section {
+    display: flex;
+    align-items: center;
+    column-gap: 1.25rem;
+}
+
+.search-box {
+    background-color: var(--white);
+    border-radius: 1rem;
+    width: 25rem;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 0 0 5px;
+}
+
+.search-box input {
+    outline: none;
+    border: none;
+    background: unset;
+    width: 100%;
+    font-size: 1.1rem;
+    font-style: italic;
+    padding: 10px 20px 10px 10px;
+}
+
+.search-box button {
+    display: flex;
+    font-size: 1.35rem;
+    margin-right: 0.5rem;
+    width: 3rem;
+    height: 2rem;
+    border-radius: 10px;
+    background-color: var(--navy);
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    padding: 3px 5px;
+}
+
+.header-left-icon {
+    display: flex;
+    font-size: 1.35rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background-color: var(--navy);
+    color: var(--white);
+    height: 2.5rem;
+    width: 2.5rem;
+}

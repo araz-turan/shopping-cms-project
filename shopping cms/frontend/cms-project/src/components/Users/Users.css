@@ -1,0 +1,25 @@
+.edit-user-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 0.5rem;
+}
+
+.edit-user-info-input-group {
+    display: flex;
+    align-items: center;
+    column-gap: 0.75rem;
+    width: 100%;
+    background-color: #f4f4f4;
+    border-radius: 0.75rem;
+    padding: 0 1.25rem;
+    margin-top: 1.25rem;
+}
+
+.edit-user-info-input {
+    outline: none;
+    border: none;
+    background-color: unset;
+    padding: 0.5rem 0.75rem;
+    font-size: 1.1rem;
+    width: 100%;
+}

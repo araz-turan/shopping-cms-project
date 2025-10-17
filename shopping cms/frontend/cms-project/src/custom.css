@@ -1,0 +1,22 @@
+@font-face {
+    font-family: Poppins;
+    src: url(./fonts/Poppins/Poppins-Regular.ttf);
+}
+
+:root {
+    --white: #ffffff;
+    --white-50: #f0f0f0f0;
+    --navy: #2f2461;
+    --turquoise: #77d5eb;
+
+}
+
+body {
+    background-color: var(--white-50);
+    display: flex;
+    direction: ltr;
+}
+
+*, body, html {
+    font-family: Poppins;
+}

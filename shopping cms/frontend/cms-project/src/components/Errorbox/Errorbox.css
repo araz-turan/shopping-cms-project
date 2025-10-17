@@ -1,0 +1,8 @@
+.cms-empty-error {
+    font-size: 2rem;
+    background-color: tomato;
+    margin-top: 2rem;
+    padding: 1rem;
+    color: var(--white);
+    text-align: center;
+}
